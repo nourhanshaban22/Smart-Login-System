@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #24353f;
+    font-family: 'Rubik', sans-serif;
+}
+h1{
+    color: #17a2b8;
+    font-size: 40px;
+    font-weight: 200;
+    font-family: 'Rubik', sans-serif;
+}
+input {
+    background-color: transparent !important;
+    color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 20px;
+}
+.container {
+    box-shadow: -4px 2px 56px -10px rgba(0, 0, 0, 1);
+}
+.navbar{
+     background-color: #24353f !important;
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+#welcom{
+      margin-top: 6rem!important;
+}

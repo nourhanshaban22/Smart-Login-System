@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <link rel="stylesheet" href="Css/style.css">
+    
+</head>
+<body>
+     
+   <div class="signup my-5 text-center">
+        <div class="container w-75 m-auto p-5 mt-5">
+            <h1>Smart Login System</h1>
+            <input type="text" class="form-control my-4 text-white" id="name" placeholder="Enter Your Name">
+            <p class="text-danger d-none" id="nameAlert"> include at least 3 letter </p>
+            <input type="email" class="form-control my-4 text-white" id="email" placeholder="Enter Your Email">
+             <p class="text-danger d-none" id="emailAlert"> name@example.com </p>
+             <input type="password" class="form-control my-4 text-white" id="password" placeholder="Enter Your Password">
+              <p class="text-danger d-none" id="passwordAlert"> you must strength your password, from 5 to 15 characters </p>
+               
+              <p class="text-success d-none" id="successalert"> Success</p> 
+
+            <p class="text-danger d-none" id="accountexist"> this account is exist !</p> 
+            <p class="text-danger d-none" id="tryagain"> signUp failed ! try again</p>
+
+             <button class="btn btn-outline-info w-100 my-3" onclick="SignUp()" id="loginBtn">Sign Up</button>
+            <p class="text-white">Don’t have an account? <a href="./index.html" class="text-white" id="login">signin</a></p>
+        </div>
+    </div>
+
+    <script src="Js/bootstrap.bundle.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+</html>
